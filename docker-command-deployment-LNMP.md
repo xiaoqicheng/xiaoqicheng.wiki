@@ -54,9 +54,9 @@ server {
 }
 
 4.docker run --name cyt_nginx  -p 80:80 -d \ \
- -v /Users/sui/www:/usr/share/nginx/html:ro \\ \
- -v /Users/sui/docker/nginx/conf.d:/etc/nginx/conf.d:ro /\ \
- --network my-ney /\ \
+ -v /Users/sui/www:/usr/share/nginx/html:ro \ \
+ -v /Users/sui/docker/nginx/conf.d:/etc/nginx/conf.d:ro \ \
+ --network my-ney \ \
  nginx
 
 注： /Users/sui/www 为宿主机项目目录 /var/www/html 为cyt_phpfpm容器中的项目目录 /usr/share/nginx/html 为cyt_nginx容器的项目目录

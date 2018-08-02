@@ -8,7 +8,7 @@
 3.docker run -d -v /var/nginx/www/html:/var/www/html -p 9000:9000 --network my-net --name cyt_phpfpm php:7.2-fpm \ 
 开启nginx并连接php \
 在/Users/sui/docker/nginx/conf.d #touch default.conf 文件 \
-#cat default.conf 
+#cat default.conf \
 server {
     listen       80;
     server_name  localhost;
